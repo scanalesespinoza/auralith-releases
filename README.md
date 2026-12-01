@@ -1,5 +1,13 @@
 # Auralith · Windows y Linux
 
+**Recomendado: instala el launcher una vez y abre siempre Auralith desde él.**
+Accede a Latest y descarga las nuevas versiones del juego sin tener que volver
+a bajar y reemplazar archivos manualmente en cada release. En Windows mantén
+activada la actualización automática; en Linux, el acceso del menú comprueba
+y actualiza el juego antes de iniciarlo. Tus partidas se conservan.
+Los instaladores siguientes incluyen el launcher; el ZIP del juego es una
+alternativa para instalaciones manuales.
+
 - [Instalador Windows x64](https://github.com/scanalesespinoza/auralith-releases/releases/download/launcher-stable/Auralith-Setup-1.1.0-Windows-x64.exe)
 - [Instalador Linux x86_64](https://github.com/scanalesespinoza/auralith-releases/releases/download/launcher-stable/Auralith-Setup-1.1.0-Linux-x64.run)
 
