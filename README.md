@@ -1,4 +1,25 @@
-# Auralith · versiones para Windows
+# Auralith · Windows y Linux
+
+- [Instalador Windows x64](https://github.com/scanalesespinoza/auralith-releases/releases/download/launcher-stable/Auralith-Setup-1.1.0-Windows-x64.exe)
+- [Instalador Linux x86_64](https://github.com/scanalesespinoza/auralith-releases/releases/download/launcher-stable/Auralith-Setup-1.1.0-Linux-x64.run)
+
+Instala como usuario normal, sin administrador ni sudo. Crea accesos en tu
+menú de aplicaciones; Windows permite además un acceso opcional en escritorio.
+Ambos conservan el juego descargado, partidas e identidades al desinstalar.
+El primer inicio descarga el juego si aún no está instalado.
+
+En Linux, abre una terminal en la carpeta descargada:
+
+```sh
+chmod u+x Auralith-Setup-1.1.0-Linux-x64.run
+./Auralith-Setup-1.1.0-Linux-x64.run
+```
+
+Linux usa un acceso de terminal que actualiza y abre el juego. Incluye el
+runtime .NET 10, requiere Bash, Python 3.8+ y flock; se validó en Ubuntu 24.04.
+Windows requiere .NET Framework 4.8 y conserva la interfaz gráfica del launcher.
+[Guía de instalación y permisos](https://github.com/scanalesespinoza/auralith-releases/releases/download/launcher-stable/INSTALL.md).
+[Checksums firmados](https://github.com/scanalesespinoza/auralith-releases/releases/download/launcher-stable/SHA256SUMS-INSTALLERS-1.1.0.txt).
 
 [Descargar Launcher 1.1.0](https://github.com/scanalesespinoza/auralith-releases/releases/download/launcher-stable/Auralith-Launcher-1.1.0-Windows-x64.zip)
 
@@ -21,7 +42,7 @@ Este repositorio distribuye versiones e instrucciones. El desarrollo del juego
 se mantiene separado. Los archivos sueltos EXE/PCK y manifiestos de los releases
 son utilizados por el actualizador; para empezar utiliza el ZIP del cliente.
 
-El cliente requiere Windows x64 y .NET Framework 4.8. Su ejecutable todavía no
+El cliente gráfico requiere Windows x64 y .NET Framework 4.8. Su ejecutable todavía no
 posee certificado comercial de editor de Windows. Las actualizaciones del juego
 sí se verifican mediante manifiesto RSA-SHA256 y hash de cada archivo.
 
